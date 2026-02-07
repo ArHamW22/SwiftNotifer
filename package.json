@@ -1,0 +1,17 @@
+{
+  "name": "brainrot-pet-tracker",
+  "version": "1.0.0",
+  "description": "Backend for syncing Roblox brainrot pet findings",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
